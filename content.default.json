@@ -1,0 +1,284 @@
+{
+  "fr": {
+    "name": "CHAIBI JAHIDA",
+    "role": "Étudiante ingénieure en mécanique",
+    "school": "Centrale Lyon ENISE",
+    "location": "Saint-Étienne, France",
+    "tagline": "Concevoir. Innover. Imaginer.",
+    "intro": "Étudiante en deuxième année de prépa intégrée à Centrale Lyon ENISE, je m'intéresse à la conception mécanique, à l'innovation et aux outils numériques. Curieuse, créative et rigoureuse, j'aime comprendre les systèmes et transformer des idées en concepts techniques.",
+    "about": "Mon parcours me permet de développer des bases en mécanique, en mathématiques et en informatique. J'apprécie particulièrement les projets qui associent réflexion, conception et résolution de problèmes. Je souhaite continuer à apprendre au contact d'équipes d'ingénierie et découvrir différents secteurs industriels.",
+    "stage": "À la recherche d'un stage de 2 à 3 mois à partir du 10 mai 2027.",
+    "projects": [
+      {
+        "title": "Conception d'un lève-moto",
+        "type": "Projet personnel · CAO",
+        "description": "Conception individuelle d'un système de levage pour moto, imaginé de A à Z et modélisé sur SolidWorks.",
+        "details": "Définition du concept et de l'architecture mécanique, création et assemblage des pièces, calculs mécaniques et travail de dimensionnement. La principale difficulté rencontrée a été liée aux calculs et aux dimensions.",
+        "result": "Conception numérique d'un assemblage 3D représentant le mécanisme imaginé. Le prototype physique n'a pas été réalisé.",
+        "tools": "SolidWorks",
+        "image": ""
+      },
+      {
+        "title": "Modélisation d'un plateau tournant",
+        "type": "Projet académique · CAO",
+        "description": "Modélisation 3D d'un plateau tournant à partir d'un cahier des charges et de plans dimensionnels fournis.",
+        "details": "Création des esquisses et des différentes pièces, reproduction des dimensions et contraintes géométriques, puis découverte des principes d'assemblage.",
+        "result": "Modèle 3D des différentes pièces et assemblage conforme aux dimensions du modèle de référence.",
+        "tools": "SolidWorks · esquisses 2D · extrusion · enlèvement de matière · congés · perçages · assemblages",
+        "image": ""
+      },
+      {
+        "title": "Prototypage et fabrication numérique",
+        "type": "Expérience de projet",
+        "description": "Découverte des étapes qui relient la conception numérique à la réalisation d'un objet physique, dans le cadre du projet de lève-moto.",
+        "details": "Participation à la préparation des modèles numériques et découverte des contraintes liées au passage de la conception virtuelle à la fabrication.",
+        "result": "Première approche du prototypage et du lien entre modélisation 3D, contraintes de fabrication et réalisation concrète. Cette expérience n'est pas présentée comme un prototype fabriqué.",
+        "tools": "SolidWorks · outils de fabrication numérique",
+        "image": ""
+      }
+    ],
+    "skills": [
+      {
+        "name": "SolidWorks",
+        "level": "Intermédiaire",
+        "group": "Conception mécanique"
+      },
+      {
+        "name": "Blender",
+        "level": "Débutant",
+        "group": "Modélisation 3D"
+      },
+      {
+        "name": "Python",
+        "level": "Bases · petits programmes et jeu simple",
+        "group": "Programmation"
+      },
+      {
+        "name": "JavaScript",
+        "level": "Notions · exercices",
+        "group": "Programmation"
+      },
+      {
+        "name": "GitHub",
+        "level": "Utilisation de dépôts",
+        "group": "Outils numériques"
+      },
+      {
+        "name": "VS Code",
+        "level": "Utilisation",
+        "group": "Outils numériques"
+      }
+    ],
+    "experiences": [
+      {
+        "title": "Chargée d'affaires · Junior Entreprise",
+        "place": "Junior Entreprise · ENISE",
+        "date": "2025 – aujourd'hui",
+        "description": "Recherche et identification de prospects, collecte d'informations entreprises, prospection par mailing et transmission des prospects à l'équipe commerciale. Travail en équipe dans le cadre du développement de la Junior Entreprise."
+      },
+      {
+        "title": "Bénévole · Organisation d'événements sportifs",
+        "place": "Club de karaté",
+        "date": "2025 – 2026",
+        "description": "Gestion des inscriptions et des participants, préparation et installation du matériel, organisation du buffet et de l'accueil du public, participation à la coordination générale des événements."
+      },
+      {
+        "title": "Concours de mathématiques",
+        "place": "Concours Evariste et Olympiades de mathématiques",
+        "date": "Terminale",
+        "description": "Participation à deux concours de mathématiques."
+      }
+    ],
+    "education": [
+      {
+        "title": "Deuxième année de prépa intégrée en ingénierie",
+        "place": "Centrale Lyon ENISE",
+        "date": "2026 – 2027"
+      },
+      {
+        "title": "Première année de prépa intégrée en ingénierie",
+        "place": "Centrale Lyon ENISE",
+        "date": "2025 – 2026"
+      },
+      {
+        "title": "Baccalauréat général",
+        "place": "Spécialités Mathématiques et Physique-Chimie · Lycée Jacob Holzer",
+        "date": "2025"
+      }
+    ],
+    "languages": [
+      {
+        "name": "Français",
+        "level": "Courant"
+      },
+      {
+        "name": "Anglais",
+        "level": "C1"
+      },
+      {
+        "name": "Arabe",
+        "level": "Courant"
+      },
+      {
+        "name": "Allemand",
+        "level": "A1"
+      },
+      {
+        "name": "Espagnol",
+        "level": "A1"
+      }
+    ],
+    "interests": [
+      "Lecture",
+      "Réalisation de vidéos et montage vidéo",
+      "Scrapbooking",
+      "Sport"
+    ],
+    "email": "jahidajiji478@outlook.com",
+    "phone": "0780794533",
+    "linkedin": "https://www.linkedin.com/in/jahida-chaibi-94527338a/",
+    "github": "",
+    "availability": "10 mai 2027"
+  },
+  "en": {
+    "name": "JAHIDA CHAIBI",
+    "role": "Mechanical Engineering Student",
+    "school": "Centrale Lyon ENISE",
+    "location": "Saint-Étienne, France",
+    "tagline": "Design. Innovate. Imagine.",
+    "intro": "I am a second-year student in the integrated preparatory programme at Centrale Lyon ENISE, interested in mechanical design, innovation and digital tools. Curious, creative and rigorous, I enjoy understanding systems and turning ideas into technical concepts.",
+    "about": "My studies are helping me build foundations in mechanics, mathematics and computer science. I particularly enjoy projects that combine analysis, design and problem-solving. I am keen to keep learning alongside engineering teams and discover different industrial sectors.",
+    "stage": "Looking for a 2–3 month internship starting 10 May 2027.",
+    "projects": [
+      {
+        "title": "Motorcycle lift design",
+        "type": "Personal project · CAD",
+        "description": "Individual design of a motorcycle lifting system, conceived from scratch and modelled in SolidWorks.",
+        "details": "Defined the concept and mechanical architecture, created and assembled the parts, and carried out mechanical calculations and sizing work. The main challenge was related to calculations and dimensions.",
+        "result": "A digital 3D assembly representing the designed mechanism. No physical prototype was manufactured.",
+        "tools": "SolidWorks",
+        "image": ""
+      },
+      {
+        "title": "Rotating platform modelling",
+        "type": "Academic project · CAD",
+        "description": "3D modelling of a rotating platform based on a supplied specification and dimensioned drawings.",
+        "details": "Created sketches and individual parts, reproduced dimensions and geometric constraints, and explored assembly principles.",
+        "result": "A 3D model of the parts and an assembly matching the reference dimensions.",
+        "tools": "SolidWorks · 2D sketches · extrusion · cut features · fillets · holes · assemblies",
+        "image": ""
+      },
+      {
+        "title": "Prototyping and digital manufacturing",
+        "type": "Project experience",
+        "description": "Explored the steps connecting digital design to the production of a physical object as part of the motorcycle-lift project.",
+        "details": "Helped prepare digital models and discovered constraints involved in moving from virtual design to manufacturing.",
+        "result": "An initial understanding of prototyping and the relationship between 3D modelling, manufacturing constraints and physical production. This is not presented as a manufactured prototype.",
+        "tools": "SolidWorks · digital manufacturing equipment",
+        "image": ""
+      }
+    ],
+    "skills": [
+      {
+        "name": "SolidWorks",
+        "level": "Intermediate",
+        "group": "Mechanical design"
+      },
+      {
+        "name": "Blender",
+        "level": "Beginner",
+        "group": "3D modelling"
+      },
+      {
+        "name": "Python",
+        "level": "Basics · simple programs and a small game",
+        "group": "Programming"
+      },
+      {
+        "name": "JavaScript",
+        "level": "Basic knowledge · exercises",
+        "group": "Programming"
+      },
+      {
+        "name": "GitHub",
+        "level": "Repository use",
+        "group": "Digital tools"
+      },
+      {
+        "name": "VS Code",
+        "level": "User",
+        "group": "Digital tools"
+      }
+    ],
+    "experiences": [
+      {
+        "title": "Business Development Officer · Junior Enterprise",
+        "place": "Junior Enterprise · ENISE",
+        "date": "2025 – present",
+        "description": "Identifying prospective clients, gathering company information, conducting email outreach and passing prospects to the sales team. Teamwork supporting the development of the Junior Enterprise."
+      },
+      {
+        "title": "Volunteer · Sports event organisation",
+        "place": "Karate club",
+        "date": "2025 – 2026",
+        "description": "Managing registrations and participants, preparing equipment, organising refreshments and welcoming the public, and helping coordinate events."
+      },
+      {
+        "title": "Mathematics competitions",
+        "place": "Evariste competition and Mathematics Olympiad",
+        "date": "Final year of high school",
+        "description": "Participated in two mathematics competitions."
+      }
+    ],
+    "education": [
+      {
+        "title": "Second year · Integrated engineering preparatory programme",
+        "place": "Centrale Lyon ENISE",
+        "date": "2026 – 2027"
+      },
+      {
+        "title": "First year · Integrated engineering preparatory programme",
+        "place": "Centrale Lyon ENISE",
+        "date": "2025 – 2026"
+      },
+      {
+        "title": "French general baccalaureate",
+        "place": "Mathematics and Physics-Chemistry specialities · Lycée Jacob Holzer",
+        "date": "2025"
+      }
+    ],
+    "languages": [
+      {
+        "name": "French",
+        "level": "Fluent"
+      },
+      {
+        "name": "English",
+        "level": "C1"
+      },
+      {
+        "name": "Arabic",
+        "level": "Fluent"
+      },
+      {
+        "name": "German",
+        "level": "A1"
+      },
+      {
+        "name": "Spanish",
+        "level": "A1"
+      }
+    ],
+    "interests": [
+      "Reading",
+      "Video creation and editing",
+      "Scrapbooking",
+      "Sports"
+    ],
+    "email": "jahidajiji478@outlook.com",
+    "phone": "0780794533",
+    "linkedin": "https://www.linkedin.com/in/jahida-chaibi-94527338a/",
+    "github": "",
+    "availability": "10 May 2027"
+  }
+}

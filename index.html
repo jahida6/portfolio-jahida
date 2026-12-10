@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio de CHAIBI JAHIDA, étudiante en ingénierie mécanique à Centrale Lyon ENISE.">
+<meta name="theme-color" content="#102747">
+<title>CHAIBI JAHIDA · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Accueil">JC<span>.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav id="mainNav">
+    <a href="#about" data-i18n="navAbout">À propos</a><a href="#education" data-i18n="navEducation">Formation</a>
+    <a href="#skills" data-i18n="navSkills">Compétences</a><a href="#projects" data-i18n="navProjects">Projets</a>
+    <a href="#experience" data-i18n="navExperience">Expériences</a><a href="#contact" data-i18n="navContact">Contact</a>
+  </nav>
+  <div class="header-actions"><div class="lang-switch"><button class="lang active" data-lang="fr">FR</button><button class="lang" data-lang="en">EN</button></div><a class="admin-link" href="admin.html" aria-label="Administration">↗</a></div>
+</header>
+<main>
+<section class="hero section-wrap" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="eyebrow-line"></span><span id="schoolTop">CENTRALE LYON ENISE · SAINT-ÉTIENNE</span></p>
+    <h1 id="heroName">CHAIBI JAHIDA</h1><h2 id="heroRole">Étudiante ingénieure en mécanique</h2>
+    <p class="hero-tagline" id="heroTagline">Concevoir. Innover. Imaginer.</p>
+    <p class="hero-intro" id="heroIntro"></p>
+    <div class="hero-actions"><a class="button button-primary" href="#projects" data-i18n="discover">Découvrir mes projets <span>↗</span></a><a class="button button-quiet" href="#contact" data-i18n="contactMe">Me contacter</a></div>
+    <p class="availability"><span class="availability-dot"></span><span id="stageText"></span></p>
+  </div>
+  <div class="hero-visual"><div class="portrait-frame"><img id="portrait" src="assets/portrait-jahida.png" alt="Portrait professionnel de Jahida Chaibi"></div><div class="visual-note"><span class="note-mark">✳</span><span id="visualNote">Curiosité · Créativité · Rigueur</span></div><div class="decor decor-one"></div><div class="decor decor-two"></div></div>
+  <div class="hero-bottom"><span>01 / PORTFOLIO</span><span>SCROLL TO EXPLORE ↓</span></div>
+</section>
+<section class="intro-strip"><div class="section-wrap strip-inner"><span>01</span><p id="aboutLead">Un esprit curieux, tourné vers la conception et l'innovation.</p><span class="strip-symbol">✳</span></div></section>
+<section class="content-section section-wrap" id="about">
+  <div class="section-heading"><p class="eyebrow">01 — <span data-i18n="aboutLabel">À PROPOS</span></p><h2 data-i18n="aboutTitle">Comprendre, concevoir, progresser.</h2></div>
+  <div class="about-grid"><p class="large-copy" id="aboutText"></p><div class="about-aside"><div class="mini-stat"><strong>02</strong><span data-i18n="yearLabel">année de prépa intégrée</span></div><div class="mini-stat"><strong>03</strong><span data-i18n="focusLabel">domaines d'intérêt : mécanique, maths, informatique</span></div></div></div>
+</section>
+<section class="content-section section-wrap tinted" id="education">
+  <div class="section-heading"><p class="eyebrow">02 — <span data-i18n="educationLabel">FORMATION</span></p><h2 data-i18n="educationTitle">Un parcours scientifique.</h2></div><div id="educationList" class="timeline"></div>
+</section>
+<section class="content-section section-wrap" id="skills">
+  <div class="section-heading"><p class="eyebrow">03 — <span data-i18n="skillsLabel">COMPÉTENCES</span></p><h2 data-i18n="skillsTitle">Des outils pour donner forme aux idées.</h2></div><div id="skillsGrid" class="skills-grid"></div>
+</section>
+<section class="content-section section-wrap dark-section" id="projects">
+  <div class="section-heading light-heading"><p class="eyebrow">04 — <span data-i18n="projectsLabel">PROJETS</span></p><h2 data-i18n="projectsTitle">Apprendre en concevant.</h2><p data-i18n="projectsLead">Quelques expériences de conception et de découverte technique.</p></div><div id="projectsGrid" class="projects-grid"></div>
+</section>
+<section class="content-section section-wrap" id="experience">
+  <div class="section-heading"><p class="eyebrow">05 — <span data-i18n="experienceLabel">EXPÉRIENCES</span></p><h2 data-i18n="experienceTitle">S'impliquer et apprendre.</h2></div><div id="experienceList" class="experience-list"></div>
+</section>
+<section class="content-section section-wrap tinted" id="interests">
+  <div class="section-heading"><p class="eyebrow">06 — <span data-i18n="interestsLabel">CENTRES D'INTÉRÊT</span></p><h2 data-i18n="interestsTitle">Au-delà de l'ingénierie.</h2></div><div id="interestsList" class="interest-list"></div><div class="languages-row"><div><p class="eyebrow" data-i18n="languagesLabel">LANGUES</p><div id="languagesList" class="language-list"></div></div></div>
+</section>
+<section class="contact-section section-wrap" id="contact">
+  <p class="eyebrow">07 — CONTACT</p><h2 data-i18n="contactTitle">Et si nous échangions ?</h2><p id="contactIntro" data-i18n="contactLead">Disponible pour échanger autour d'un stage et de nouvelles expériences en ingénierie.</p>
+  <a id="emailButton" class="button button-light" href="mailto:jahidajiji478@outlook.com">Me contacter par e-mail ↗</a>
+  <div class="contact-meta"><span id="contactLocation">Saint-Étienne, France</span><a id="linkedinLink" href="https://www.linkedin.com/in/jahida-chaibi-94527338a/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a id="githubLink" hidden target="_blank" rel="noreferrer">GitHub ↗</a><a id="phoneLink" href="tel:0780794533">07 80 79 45 33</a></div>
+</section>
+</main>
+<footer><a class="brand" href="#home">JC<span>.</span></a><span>© <span id="year"></span> CHAIBI JAHIDA</span><a href="admin.html" data-i18n="adminAccess">Accès administration</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
